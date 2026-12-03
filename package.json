@@ -4,6 +4,9 @@
   "description": "Dynamic JavaScript Heatmaps for the Web",
   "homepage": "https://github.com/pa7/heatmap.js",
   "main": "build/heatmap.min.js",
+  "engines": {
+    "node": "^24.0.0 || ^26.0.0"
+  },
   "devDependencies": {
     "grunt": ">= 0.4.1",
     "coffee-script": ">= 1.6.3",
